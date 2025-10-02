@@ -1,1 +1,13 @@
+# Virtual environments
+chatbot_ollama/
+
+# Environment variables
 .env
+
+# IDE files
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
